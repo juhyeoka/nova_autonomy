@@ -1,0 +1,3 @@
+-r requirements.txt
+ultralytics>=8.4.230,<9
+lap>=0.5.12,<0.6

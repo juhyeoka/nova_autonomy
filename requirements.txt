@@ -1,0 +1,7 @@
+numpy>=1.24,<3
+opencv-python>=4.10,<6
+requests>=2.31,<3
+pillow>=10,<14
+
+# Optional AI modes (follow/head): install requirements-ai.txt.
+# PyTorch is supplied by the optional Ultralytics dependency installation.
